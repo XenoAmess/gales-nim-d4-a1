@@ -1,0 +1,117 @@
+ID	D4 statement or proof step	Lean declaration
+1	§1. Mex and termination	GalesNim.Threshold.mex_range_nonempty
+2	§1. Mex and termination	GalesNim.Threshold.reductions_sum_lt
+3	Lemma 3. Discrepancy retreat	GaleLayers.retreat
+4	Theorem 4. Both onsets and witnesses at all positive ranks	GaleLayers.targetRank
+5	Theorem 4. Both onsets and witnesses at all positive ranks	GaleLayers.sharpRank
+6	Theorem 4. Both onsets and witnesses at all positive ranks	GaleLayers.Sharp.attained
+7	Theorem 4. Unrestricted upper bound	GaleLayers.triangleRank
+8	Theorem 4. Lagged witnesses and failure of both paired tests	GaleLayers.Lag.attained
+9	§1. The stop rule and live recursion	GalesNim.Threshold.grundy_at_terminal
+10	§1. The stop rule and live recursion	GalesNim.Threshold.grundy_at_live
+11	§4. Invariance under adding surplus ones	GalesNim.Threshold.grundy_pad_units
+12	Theorem 8. XOR at surplus one	GalesNim.Threshold.reductions_xor_ne
+13	Theorem 8. XOR at surplus one	GalesNim.Threshold.reductions_xor_covers
+14	Theorem 8. XOR at surplus one	GalesNim.Threshold.grundy_last_deletion
+15	§4. Rank descent and pairing of legal moves	GalesNim.Threshold.Dam.Label.low
+16	§4. Rank descent and pairing of legal moves	GalesNim.Threshold.Dam.Label.pair
+17	§4. Rank descent and pairing of legal moves	GalesNim.Threshold.Dam.Label.menu
+18	§4 and §6. Comparison of cutoffs	GalesNim.Threshold.Dam.dk_le
+19	§4 and §6. Comparison of cutoffs	GalesNim.Threshold.Dam.star_le
+20	Theorem 4. Prescribed-value onset	GaleLayers.value_onset
+21	§1 and §6. Maximal admissible indices	GalesNim.Threshold.Dam.triK_max
+22	§1 and §6. Maximal admissible indices	GalesNim.Threshold.Dam.tri_max
+23	Corollary 5. Moves and observation semantics	GalesNim.Threshold.Dam.valid_next
+24	Corollary 5. Moves and observation semantics	GalesNim.Threshold.Dam.step_bounds
+25	Corollary 5. Moves and observation semantics	GalesNim.Threshold.Dam.obs_iff_all_paths
+26	Theorem 7. Necessary move label	GalesNim.Threshold.Dam.area_counter
+27	§4. Distinct parts and the option bound	GalesNim.Threshold.Dam.exists_tri
+28	§4. Distinct parts and the option bound	GalesNim.Threshold.Dam.exists_triK
+29	§4. Distinct parts and the option bound	GalesNim.Threshold.Dam.excess_distinct
+30	§4. Distinct parts and the option bound	GalesNim.Threshold.Dam.distinct_bound
+31	§4. Distinct parts and the option bound	GalesNim.Threshold.Dam.menu_card
+32	§4. Distinct parts and the option bound	GalesNim.Threshold.Dam.cap
+33	Corollary 5. Depth-preserving compression	GalesNim.Threshold.Dam.remove_depth_star
+34	§6. Uniform positive-depth cost	GalesNim.Threshold.Dam.area_cost
+35	Theorem 8. Full surplus-two table including finite verification and extension	GalesNim.Threshold.Dam.RootArea.box
+36	Theorem 8. Full surplus-two table including finite verification and extension	GalesNim.Threshold.Dam.RootArea.verify
+37	Theorem 8. Full surplus-two table including finite verification and extension	GalesNim.Threshold.Dam.RootArea.solve
+38	Theorem 8. Root discrepancies and least allowance	GalesNim.Threshold.Dam.RootArea.discrepancy
+39	Theorem 8. Root discrepancies and least allowance	GalesNim.Threshold.Dam.RootArea.odd_discrepancy
+40	Theorem 8. Root discrepancies and least allowance	GalesNim.Threshold.Dam.root_area_cost
+41	Theorem 7. Fixed-depth and all-depth minima	GalesNim.Threshold.Dam.fixed_area_iff_roots
+42	Theorem 7. Fixed-depth and all-depth minima	GalesNim.Threshold.Dam.depthCost_min
+43	Theorem 7. Fixed-depth and all-depth minima	GalesNim.Threshold.Dam.root_depth_exact
+44	Conclusion. Prefix maximum and limit transfer	GalesNim.Threshold.Dam.area_conclusion
+45	Theorem 6. Least onset of labelled observations	GalesNim.Threshold.Dam.sharp_labelled_onset
+46	Lemma 2. Reachability, bijection and exact layer count	GalesNim.Threshold.Dam.liveReach_iff
+47	Lemma 2. Reachability, bijection and exact layer count	GalesNim.Threshold.Dam.table_bijective
+48	Lemma 2. Reachability, bijection and exact layer count	GalesNim.Threshold.Dam.live_count
+49	Lemma 2. Reachability, bijection and exact layer count	GalesNim.Threshold.Dam.live_layer_count
+50	Lemma 2. Adjacent layers and peak	GalesNim.Threshold.Dam.pair_card
+51	Lemma 2. Adjacent layers and peak	GalesNim.Threshold.Dam.peak_iff
+52	§2. Evaluation order and full table	GalesNim.Threshold.Dam.layer_predecessor
+53	§2. Evaluation order and full table	GalesNim.Threshold.Dam.earlier
+54	§2. Evaluation order and full table	GalesNim.Threshold.Dam.fullValue_correct
+55	§2. Full rectangles and exact slot ratio	GalesNim.Threshold.Dam.width_full
+56	§2. Full rectangles and exact slot ratio	GalesNim.Threshold.Dam.peak_full
+57	§2. Full rectangles and exact slot ratio	GalesNim.Threshold.Dam.full_cost
+58	§2. Full rectangles and exact slot ratio	GalesNim.Threshold.Dam.slots_ratio
+59	Theorem 6. Saturation, proper subdiagrams and diagonal values	GalesNim.Threshold.Dam.saturated_read
+60	Theorem 6. Saturation, proper subdiagrams and diagonal values	GalesNim.Threshold.Dam.diagonal_seed
+61	Theorem 6. Saturation, proper subdiagrams and diagonal values	GalesNim.Threshold.Dam.diagonal_full
+62	§1. False extrapolation	GalesNim.Threshold.Dam.root_test_fails
+63	Theorem 1. Pair removal and trimming arithmetic	GalesNim.Threshold.Dam.Work.shift_spec
+64	Theorem 1. Pair removal and trimming arithmetic	GalesNim.Threshold.Dam.Work.compress_bounds
+65	Theorem 1. Pair removal and trimming arithmetic	GalesNim.Threshold.Dam.Work.trim_bounds
+66	§2. Determinism and propagation	GalesNim.Threshold.Dam.Work.paired_common
+67	§2. Determinism and propagation	GalesNim.Threshold.Dam.Work.even_repeat
+68	§2. Layer schedule and update	GalesNim.Threshold.Dam.Work.schedule_length
+69	§2. Layer schedule and update	GalesNim.Threshold.Dam.Work.sweep_correct
+70	Theorem 1. Every admissible even removal	GalesNim.Threshold.Dam.Work.remove_pairs
+71	Theorem 1. Repeat detection and compressed evaluation	GalesNim.Threshold.Dam.Work.compare_pages
+72	Theorem 1. Repeat detection and compressed evaluation	GalesNim.Threshold.Dam.Work.jump_correct
+73	Theorem 1. Repeat detection and compressed evaluation	GalesNim.Threshold.Dam.Work.roll_correct
+74	Theorem 1. Repeat detection and compressed evaluation	GalesNim.Threshold.Dam.Work.trim_correct
+75	Theorem 1. Repeat detection and compressed evaluation	GalesNim.Threshold.Dam.Work.cap_correct
+76	§4. Exact read count	GalesNim.Threshold.Dam.Work.reads_card
+77	§4. Exact read count	GalesNim.Threshold.Dam.Work.board_reads
+78	§4. Setup, time, storage and working precision	GalesNim.Threshold.Dam.Work.setup_bound
+79	§4. Setup, time, storage and working precision	GalesNim.Threshold.Dam.Work.charge_bound
+80	§4. Setup, time, storage and working precision	GalesNim.Threshold.Dam.Work.time_bound
+81	§4. Setup, time, storage and working precision	GalesNim.Threshold.Dam.Work.space_bound
+82	§4. Setup, time, storage and working precision	GalesNim.Threshold.Dam.Work.working_bits_suffice
+83	§4. Setup, time, storage and working precision	GalesNim.Threshold.Dam.Work.jump_word_cost
+84	Theorem 1. Digit processing and the bit charge model	GalesNim.Threshold.Dam.Work.digits_correct
+85	Theorem 1. Digit processing and the bit charge model	GalesNim.Threshold.Dam.Work.digit_width
+86	Theorem 1. Digit processing and the bit charge model	GalesNim.Threshold.Dam.Work.repeatIndex_correct
+87	Theorem 1. Digit processing and the bit charge model	GalesNim.Threshold.Dam.Work.quadratic_setup
+88	Theorem 1. Digit processing and the bit charge model	GalesNim.Threshold.Dam.Work.computed_cap
+89	§2. In-place comparison and two buffers	GalesNim.Threshold.Dam.Work.overlay_card
+90	§2. In-place comparison and two buffers	GalesNim.Threshold.Dam.Work.overwrite_compare
+91	§2. In-place comparison and two buffers	GalesNim.Threshold.Dam.Work.old_and_new_slots
+92	Theorem 1 and §4. Both algorithms and a value test	GalesNim.Threshold.Dam.Work.cutoff_algorithms
+93	Theorem 1 and §4. Both algorithms and a value test	GalesNim.Threshold.Dam.Work.target_value_test
+94	§4. Index size and staircase lower bound	GalesNim.Threshold.Dam.length_lt_shapes
+95	§4. Index size and staircase lower bound	GalesNim.Threshold.Dam.stairs_area
+96	§4. Index size and staircase lower bound	GalesNim.Threshold.Dam.stairs_lower
+97	§4. Index size and staircase lower bound	GalesNim.Threshold.Dam.stairs_sqrt_lower
+98	§7. Repeated and sparse examples	GalesNim.Threshold.Dam.repeated_example
+99	§4. Euler product and square-root exponential bound	GalesNim.Threshold.Dam.diagrams_sqrt_bound
+100	§4. Euler product and square-root exponential bound	GalesNim.Threshold.Dam.partition_hasProd
+101	§4. Euler product and square-root exponential bound	GalesNim.Threshold.Dam.partition_log_series
+102	§4. Euler product and square-root exponential bound	GalesNim.Threshold.Dam.diagrams_infinite_product
+103	§4. Sharpened onset for the common rectangle	GalesNim.Threshold.Dam.sharp_rectangle
+104	Theorem 1. Explicit stone bound and value preservation	GalesNim.Threshold.Dam.stone_count
+105	Theorem 1. Explicit stone bound and value preservation	GalesNim.Threshold.Dam.Work.reduce_to_stones
+106	Theorem 1. Combined parameter bound including zero area	GalesNim.Threshold.Dam.Work.polynomial_charge
+107	Theorem 1. Combined parameter bound including zero area	GalesNim.Threshold.Dam.Work.all_diagrams
+108	Theorem 1. Combined parameter bound including zero area	GalesNim.Threshold.Dam.Work.article_bits
+109	§4. Huge input and its 64-stone representative	GalesNim.Threshold.Dam.Work.huge_example
+110	Theorem 8. Three-height XOR formula	GalesNim.Threshold.Dam.xor_triple
+111	§7. Exact weighted subdiagram and cell counts	GalesNim.Threshold.Dam.enumerate_correct
+112	§7. Exact weighted subdiagram and cell counts	GalesNim.Threshold.Dam.benchmark_counts
+113	§7. All live multiset and threshold pairs with up to eight heaps of heights one to seven	GalesNim.Threshold.Dam.live_sample_count
+114	Theorem 4. Explicit paired family	GaleLayers.Sharp.explicit_wave
+115	Theorem 4. Explicit lagged family	GaleLayers.Lag.explicit_wave
+116	§4. Rounding the sharp cutoff	GalesNim.Threshold.Dam.Work.cutoff_gap
